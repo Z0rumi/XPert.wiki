@@ -23,7 +23,7 @@
 3. Hier steht die Beschreibung des Kursmoduls.
 4. Mit dem Klicken auf das kleine Kreuz schließt sich das Fenster.
 
-![expert_löschen](uploads/856d01dae7495a4559dcc2010a8744f1/expert_l%C3%B6schen.PNG)
+![expert_löschen](uploads/856d01dae7495a4559dcc2010a8744f1/expert_loeschen.PNG)
 
 1. Mit dem Klicken auf den Button "Expert\*in löschen" wird ein Fenster geöffnet.
 2. Mit dem Klicken auf den Button "Bestätigen" wird die Expert\*in endgültig gelöscht.
