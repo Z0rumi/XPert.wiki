@@ -18,14 +18,14 @@
 3. Hier stehen alle Informationen über den zugewiesenen Experten.
 4. Mit dem Klicken auf das kleine Kreuz schließt sich das Fenster.
 
-![projekt_detail_datei_löschen](uploads/378254a2c70c9e7757af9aeb7887fef4/projekt_detail_datei_l%C3%B6schen.PNG)
+![projekt_detail_datei_löschen](uploads/378254a2c70c9e7757af9aeb7887fef4/projekt_detail_datei_loeschen.PNG)
 
 1. Mit dem Klick auf das "Löschen" Button wird ein Fenster geöffnet.
 2. Das Fenster für das Löschen des Dokuments wird geöffnet.
 3. Mit dem Klick auf den Button "Bestätigen" wird das Dokument endgültig gelöscht.
 4. Mit dem Klick auf den Button "Abbrechen" wird der Löschvorgang abgebrochen.
 
-![projekt_detail_löschen](uploads/71cade15e644a18d803d9ac778e0141d/projekt_detail_l%C3%B6schen.PNG)
+![projekt_detail_löschen](uploads/71cade15e644a18d803d9ac778e0141d/projekt_detail_loeschen.PNG)
 
 1. Mit dem Klicken auf das "Projekt löschen" Button wird ein Fenster geöffnet.
 2. Das Fenster für das Löschen des Projekts wird geöffnet.
