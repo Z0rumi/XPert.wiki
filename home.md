@@ -1,6 +1,4 @@
----
-title: XPert Wiki
----
+# XPert Wiki
 
 ## Inhaltsverzeichnis
 

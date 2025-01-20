@@ -1,7 +1,7 @@
 Herzlich willkommen beim „XPert“-Portal des Frankfurter Instituts für Technologie und Innovation (FiTI)!\
 Mit XPert kann man Expert\*innen, Projekte, Kursmodule und Themen-/Fachgebiete verwalten. Je nach Rolle stehen unterschiedliche Funktionen und Zugriffsrechte zur Verfügung.
 
-#### **Überblick**
+## **Überblick**
 
 * **Expert\*innen verwalten**: Neue Expert\*innen anlegen, bearbeiten oder löschen.
 * **Projekte koordinieren**: Projekte erstellen, bearbeiten oder löschen.
@@ -12,29 +12,29 @@ Mit XPert kann man Expert\*innen, Projekte, Kursmodule und Themen-/Fachgebiete v
 
 Im Folgenden findest man eine kurze Anleitung zu den wichtigsten Abläufen sowie Links zu den detaillierten Erklärungen.
 
-### Rollen:
+## Rollen:
 
-#### Rolle der FITI-Mitarbeiter\*in:
+### Rolle der FITI-Mitarbeiter\*in:
 
 FITI-Mitarbeiter\*innen können im Portal Expertinnen, Projekte, Kursmodule und Themen-/Fachgebiete erstellen, bearbeiten und löschen. Im Gegensatz zum Admin steht ihnen jedoch **keine Benutzerverwaltung** zur Verfügung, sodass sie keine Benutzerkonten hinzufügen, bearbeiten oder löschen können.
 
-#### Rolle der Expert\*in:
+### Rolle der Expert\*in:
 
 Die Expert\*in kann sich mit einem Link im Portal registrieren, ein eigenes Profil anlegen und dieses bearbeiten. Zudem hat sie Leserechte auf die Projekte, denen sie zugewiesen ist. Im Gegensatz zu den anderen Rollen stehen der Expert\*in jedoch **keine** Verwaltungsfunktionen zur Verfügung.
 
-#### **Rolle der Praktikant\*in:**
+### **Rolle der Praktikant\*in:**
 
 Die Praktikantin hat im Portal nur eingeschränkte Leserechte und kann daher Expert\*innen, Projekte, Kursmodule sowie Themen-/Fachgebiete lediglich einsehen, jedoch **nicht** bearbeiten, löschen oder neue erstellen. Erweiterte Funktionen, wie sie eine Admin besitzt, stehen der Praktikant\*in ebenfalls **nicht** zur Verfügung.
 
-#### **Rolle des Admins:**
+### **Rolle des Admins:**
 
 Der Admin hat im Portal die gleichen Rechte wie eine FITI-Mitarbeiter\*in und kann daher Expert\*innen, Projekte, Kursmodule sowie Themen-/Fachgebiete verwalten. **Zusätzlich** verfügt der Admin über erweiterte Funktionen in der **Benutzerverwaltung** und kann Benutzerkonten anlegen, bearbeiten oder löschen.
 
-### **Allgemeiner Ablauf:**
+## **Allgemeiner Ablauf:**
 
 1. **Rolle der FITI-Mitarbeiter\*in:**
    1. Anmeldung:
-      * [Login](Benutzerhandbuch/Login)
+      * [Login](Benutzerhandbuch/Login.md)
       * [Startseite](Benutzerhandbuch/Startseite)
    2. Projekte Verwaltung:
       * [Projekt Übersicht](Benutzerhandbuch/Projekt-%C3%9Cbersicht)
