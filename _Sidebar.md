@@ -2,6 +2,8 @@
 
 ## Handbücher
 * [Entwicklerhandbuch](Entwicklerhandbuch)
+  * [Softwaredokumentation](Softwaredokumentation)
+    * [ER-Diagramm](ER-Diagramm)
 * [Benutzerhandbuch](Benutzerhandbuch)
 
   * **Rolle: FITI-Mitarbeiter**
