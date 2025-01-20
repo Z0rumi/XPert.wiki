@@ -143,7 +143,7 @@ volumes:
 4. Teste den Status indem du auf deinem Hostsystem die Seite [https://localhost:3000/](https://localhost:3000/) aufrufst.
 
 # Softwaredokumentation
-Die Softwaredokumentation finden Sie [hier.](home/Entwicklerhandbuch/Softwaredokumentation)
+Die Softwaredokumentation finden Sie [hier.](Softwaredokumentation)
 
 # Wichtige Befehle
 Im Folgenden werden Commands aufgelistet, die in der Entwicklung mit Rails häufig verwendet werden.
