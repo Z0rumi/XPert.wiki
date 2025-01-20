@@ -1,6 +1,4 @@
-# XPert Wiki
-
-## Inhaltsverzeichnis
+# Inhaltsverzeichnis
 
 1. [Benutzerhandbuch](Benutzerhandbuch)
 2. [Entwicklerhandbuch](Entwicklerhandbuch)
