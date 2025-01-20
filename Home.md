@@ -1,4 +1,6 @@
-# Inhaltsverzeichnis
+# Xpert Wiki
+
+## Inhaltsverzeichnis
 
 1. [Benutzerhandbuch](Benutzerhandbuch)
 2. [Entwicklerhandbuch](Entwicklerhandbuch)
