@@ -34,7 +34,7 @@ Der Admin hat im Portal die gleichen Rechte wie eine FITI-Mitarbeiter\*in und ka
 
 1. **Rolle der FITI-Mitarbeiter\*in:**
    1. Anmeldung:
-      * [Login](Login.)
+      * [Login](Login)
       * [Startseite](Startseite)
    2. Projekte Verwaltung:
       * [Projekt Übersicht](Projekt-%C3%9Cbersicht)
