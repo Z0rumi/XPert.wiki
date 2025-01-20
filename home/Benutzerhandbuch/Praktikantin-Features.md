@@ -38,7 +38,7 @@ title: Praktikant*in Funktionen
 7. Hier sieht man den aktuellen Benutzerstatus sowie die E-Mail. Ein Klick auf diesen Bereich führt zu Benutzerkonto Bearbeitung und Abmeldeoption.
 8. In der Mitte des Bildschirms wird man persönlich mit der E-Mail begrüßt.
 
-![Expert\_übersicht_intern](uploads/edb4cb6dc761f78f43afcd2684498910/Expert_%C3%BCbersicht_intern.PNG)
+![Expert\_übersicht_intern](uploads/edb4cb6dc761f78f43afcd2684498910/Expert_uebersicht_intern.PNG)
 
 1. Das ist die Seite der Expert\*innen Übersicht.
 2. Hier ist die Liste aller Expert\*innen Profile.
@@ -56,7 +56,7 @@ title: Praktikant*in Funktionen
 4. Hier werden die Daten für das Reisen angezeigt.
 5. Mit einem Klick auf das umkreiste i, werden die Informationen zum Kursmodul angezeigt.
 
-![Projekt\_übersicht_intern](uploads/82af02677b24ab41a14e5ca7ee23d7f9/Projekt_%C3%BCbersicht_intern.PNG)
+![Projekt\_übersicht_intern](uploads/82af02677b24ab41a14e5ca7ee23d7f9/Projekt_uebersicht_intern.PNG)
 
 1. Das ist die Übersichtseite der Projekte.
 2. Hier ist die Liste aller Projekte aufgelistet.
@@ -92,7 +92,7 @@ title: Praktikant*in Funktionen
 4. Mit dem Button "Passwort ändern", kann man das Passwort ändern.
 5. Wenn man auf den Link "Zurück" klickt, gelangt man auf die Startseite.
 
-![email\_ändern_intern](uploads/fa0447b405a5a84c348bf3167ac114ba/email_%C3%A4ndern_intern.PNG)
+![email\_ändern_intern](uploads/fa0447b405a5a84c348bf3167ac114ba/email_aendern_intern.PNG)
 
 1. Das ist die Seite für die Änderung der E-Mail.
 2. In das Freitextfeld wird die neue E-Mail eingetragen.
@@ -100,7 +100,7 @@ title: Praktikant*in Funktionen
 4. Mit dem Button "Speichern" wird die Änderung gespeichert.
 5. Mit dem Link "Zurück", gelangt man zurück auf die Seite für die Benutzerkonto Bearbeitung.
 
-![pw\_ändern_intern](uploads/08562af76bae2e5b47e1ef6ca99d6f56/pw_%C3%A4ndern_intern.PNG)
+![pw\_ändern_intern](uploads/08562af76bae2e5b47e1ef6ca99d6f56/pw_aendern_intern.PNG)
 
 1. Das ist die Seite für die Änderung des Passworts.
 2. In das Freitextfeld wird das neue Passwort eingetragen.
