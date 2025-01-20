@@ -5,7 +5,7 @@
 3. Mit dem Klicken auf den Button "Bearbeiten" kann man vorhandene Benutzer\*in bearbeiten.
 4. Mit dem Klicken auf den Button "Löschen" kann man vorhandene Benutzer\*in löschen.
 
-![Admin_Benutzer_löschen](uploads/47a513be69fa245532f335428d7c1a36/Admin_Benutzer_l%C3%B6schen.PNG)
+![Admin_Benutzer_löschen](uploads/47a513be69fa245532f335428d7c1a36/Admin_Benutzer_loeschen.PNG)
 
 1. Mit dem Klicken auf den Button "Löschen" kann man den vorhandene Benutzer\*in löschen.
 2. Das Fenster für das Löschen der Benutzer\*in wird geöffnet.

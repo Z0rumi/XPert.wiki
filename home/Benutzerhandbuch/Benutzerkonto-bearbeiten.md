@@ -15,7 +15,7 @@
 7. Über diesen Menübutton gelangt man zu den Projektübersichten.
 8. Unter „Verwaltung“ findet man die Verwaltung von „Themen-/Fachgebiete“ und „Kursmodule“
 
-![email\_ändern](uploads/cb7ee6e84ffe164d47895d7baf4bd725/email_%C3%A4ndern.PNG)
+![email\_ändern](uploads/cb7ee6e84ffe164d47895d7baf4bd725/email_aendern.PNG)
 
 1. Das ist die Seite für die Änderung der E-Mail.
 2. In das Freitextfeld wird die neue E-Mail eingetragen.
@@ -23,7 +23,7 @@
 4. Mit dem Button "Speichern" wird die Änderung gespeichert.
 5. Mit dem Link "Zurück", gelangt man zurück auf die Seite für die Benutzerkonto Bearbeitung.
 
-![pw\_ändern](uploads/71b50c836d020c04a03958ece8b6e59b/pw_%C3%A4ndern.PNG)
+![pw\_ändern](uploads/71b50c836d020c04a03958ece8b6e59b/pw_aendern.PNG)
 
 1. Das ist die Seite für die Änderung des Passworts.
 2. In das Freitextfeld wird das neue Passwort eingetragen.

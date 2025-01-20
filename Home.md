@@ -1,4 +1,4 @@
-# XPert Wiki
+# Xpert Wiki
 
 ## Inhaltsverzeichnis
 

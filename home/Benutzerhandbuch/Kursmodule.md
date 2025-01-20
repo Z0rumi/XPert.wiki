@@ -7,7 +7,7 @@
 5. Mit dem Klicken auf den Button "Bearbeiten" kann man vorhandene Kursmodule bearbeiten.
 6. Mit dem Klicken auf den Button "Löschen" kann man vorhandene Kursmodule löschen.
 
-![kurs_löschen](uploads/eb4a522937eb5a9942e2da85d45daeaa/kurs_l%C3%B6schen.PNG)
+![kurs_löschen](uploads/eb4a522937eb5a9942e2da85d45daeaa/kurs_loeschen.PNG)
 
 1. Mit dem Klicken auf den Button "Löschen" kann man das vorhandene Kursmodul löschen.
 2. Das Fenster für das Löschen des Kursmoduls wird geöffnet.
