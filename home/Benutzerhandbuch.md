@@ -60,7 +60,7 @@ Der Admin hat im Portal die gleichen Rechte wie eine FITI-Mitarbeiter\*in und ka
 4. **Rolle des Admins:**
    * [Admin Login](Admin-Login)
    * [Admin Startseite](Admin-Startseite)
-   * [Admin Benutzerverwaltung](Admin-Benutzerverwaltung-)
+   * [Admin Benutzerverwaltung](Admin-Benutzerverwaltung)
    * Die selben Funktionen, wie bei der **Rolle der FITI-Mitarbeiter\*innen _(siehe oben)_**
 
 Mit diesem Benutzerhandbuch erhält man eine Übersicht über die wichtigsten Funktionen der Anwendung „XPert“.
