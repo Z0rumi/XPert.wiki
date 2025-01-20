@@ -7,7 +7,7 @@
 5. Mit dem Klicken auf den Button "Bearbeiten" kann man vorhandene Themen-/Fachgebiete bearbeiten.
 6. Mit dem Klicken auf den Button "Löschen" kann man vorhandene Themen-/Fachgebiete löschen.
 
-![thema_löschen](uploads/7d1137710f79ecae7a371f299a3b67dd/thema_l%C3%B6schen.PNG)
+![thema_löschen](uploads/7d1137710f79ecae7a371f299a3b67dd/thema_loeschen.PNG)
 
 1. Mit dem Klicken auf den Button "Löschen" kann man das vorhandene Themen-/Fachgebiet löschen.
 2. Das Fenster für das Löschen des Themen-/Fachgebiets wird geöffnet.
