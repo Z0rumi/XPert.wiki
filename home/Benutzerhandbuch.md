@@ -34,33 +34,33 @@ Der Admin hat im Portal die gleichen Rechte wie eine FITI-Mitarbeiter\*in und ka
 
 1. **Rolle der FITI-Mitarbeiter\*in:**
    1. Anmeldung:
-      * [Login](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Login)
-      * [Startseite](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Startseite)
+      * [Login](Benutzerhandbuch/Login)
+      * [Startseite](Benutzerhandbuch/Startseite)
    2. Projekte Verwaltung:
-      * [Projekt Übersicht](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Projekt-%C3%9Cbersicht)
-      * [Projekt Detailansicht](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Projekt-Detailansicht)
-      * [Projekt Bearbeitenseite](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Projekt-Bearbeitenseite)
-      * [Projekt Erstellung](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Projekt-Erstellung)
+      * [Projekt Übersicht](Benutzerhandbuch/Projekt-%C3%9Cbersicht)
+      * [Projekt Detailansicht](Benutzerhandbuch/Projekt-Detailansicht)
+      * [Projekt Bearbeitenseite](Benutzerhandbuch/Projekt-Bearbeitenseite)
+      * [Projekt Erstellung](Benutzerhandbuch/Projekt-Erstellung)
    3. Themen-/Fachgebiete Verwaltung:
-      * [Themen und Fachgebiete](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Themen--und-Fachgebiete)
+      * [Themen und Fachgebiete](Benutzerhandbuch/Themen--und-Fachgebiete)
    4. Kursmodule Verwaltung:
-      * [Kursmodule](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Kursmodule)
+      * [Kursmodule](Benutzerhandbuch/Kursmodule)
    5. Benutzerkonto Verwaltung:
-      * [Benutzerkonto bearbeiten](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Benutzerkonto-bearbeiten)
+      * [Benutzerkonto bearbeiten](Benutzerhandbuch/Benutzerkonto-bearbeiten)
    6. Expert\*innen Verwaltung:
-      * [Expert\*in Übersicht](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Expertin-%C3%9Cbersicht)
-      * [Expert\*in Detailansicht](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Expertin-Detailansicht)
-      * [Expert\*in Bearbeitenseite](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Expertin-Bearbeitenseite)
-      * [Expert\*in anlegen](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Expertin-anlegen)
+      * [Expert\*in Übersicht](Benutzerhandbuch/Expertin-%C3%9Cbersicht)
+      * [Expert\*in Detailansicht](Benutzerhandbuch/Expertin-Detailansicht)
+      * [Expert\*in Bearbeitenseite](Benutzerhandbuch/Expertin-Bearbeitenseite)
+      * [Expert\*in anlegen](Benutzerhandbuch/Expertin-anlegen)
 2. **Rolle der Expert\*in:**
-   * [Als Expert\*in registieren](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Als-Expertinnen-registrieren)
-   * [Als Expert\*in Profilkonto bearbeiten](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Als-Expertin-Profilkonto-Bearbeiten)
+   * [Als Expert\*in registieren](Benutzerhandbuch/Als-Expertinnen-registrieren)
+   * [Als Expert\*in Profilkonto bearbeiten](Benutzerhandbuch/Als-Expertin-Profilkonto-Bearbeiten)
 3. **Rolle der Praktikant\*in:**
-   * [Praktikant\*in Funktionen](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Praktikantin-Features)
+   * [Praktikant\*in Funktionen](Benutzerhandbuch/Praktikantin-Features)
 4. **Rolle des Admins:**
-   * [Admin Login](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Admin-Login)
-   * [Admin Startseite](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Admin-Startseite)
-   * [Admin Benutzerverwaltung](https://git.it.hs-heilbronn.de/it/courses/seb/lab/ws24/group3/xpert/-/wikis/home/Benutzerhandbuch/Admin-Benutzerverwaltung-)
+   * [Admin Login](Benutzerhandbuch/Admin-Login)
+   * [Admin Startseite](Benutzerhandbuch/Admin-Startseite)
+   * [Admin Benutzerverwaltung](Benutzerhandbuch/Admin-Benutzerverwaltung-)
    * Die selben Funktionen, wie bei der **Rolle der FITI-Mitarbeiter\*innen _(siehe oben)_**
 
 Mit diesem Benutzerhandbuch erhält man eine Übersicht über die wichtigsten Funktionen der Anwendung „XPert“.
