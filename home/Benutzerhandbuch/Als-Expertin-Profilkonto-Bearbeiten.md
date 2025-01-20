@@ -11,14 +11,14 @@ title: Als Expert*in Profilkonto bearbeiten
 3. Mit dem Button "Benutzerkonto löschen", löscht die Expert\*in endgültig das Benutzerkonto.
 4. Wenn man auf den Link "Zurück" klickt, gelangt die Expert\*in auf die Detailansicht des Profils.
 
-![expert_email\_ändern](uploads/49aca9e29557b3fa0c760af9b61bb531/expert_email_%C3%A4ndern.PNG)
+![expert_email\_ändern](uploads/49aca9e29557b3fa0c760af9b61bb531/expert_email_aendern.PNG)
 
 1. In das Freitextfeld wird die neue E-Mail eingetragen.
 2. In das Freitextfeld wird das aktuelle Passwort eingetragen.
 3. Mit dem Button "Speichern" wird die Änderung gespeichert.
 4. Mit dem Link "Zurück", gelangt man zurück auf die Seite für die Benutzerkonto Bearbeitung.
 
-![expert_pw\_ändern](uploads/26f7419c4e20ac6740f18a36014297eb/expert_pw_%C3%A4ndern.PNG)
+![expert_pw\_ändern](uploads/26f7419c4e20ac6740f18a36014297eb/expert_pw_aendern.PNG)
 
 1. In das Freitextfeld wird das neue Passwort eingetragen.
 2. In das Freitextfeld wird das neue Passwort wiederholt eingetragen.
